@@ -5608,5 +5608,16 @@
 "hthg": 1,
 "htag": 0,
 "corners": 14
+},
+{
+"comp": "Premier League",
+"date": "2026-12-03",
+"home": "Tottenham",
+"away": "Fulham",
+"hg": 1,
+"ag": 1,
+"hthg": 0,
+"htag": 1,
+"corners": 6
 }
 ]
