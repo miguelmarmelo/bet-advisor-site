@@ -4652,8 +4652,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.0566,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-1"
 },
 "intl|98415e21c147d701bd81e70b1af0f3a7|1X2|Vitória Bayer Leverkusen": {
 "src": "intl",
@@ -4700,8 +4700,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.0972,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-1"
 },
 "intl|08bc048e18105e5b3e41fae5d67a0500|1X2|Vitória Hamburger SV": {
 "src": "intl",
@@ -4724,8 +4724,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.3279,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "1-2"
 },
 "intl|aec86b479e922f437ba228b9a9d74da1|1X2|Vitória Lazio": {
 "src": "intl",
@@ -4868,8 +4868,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.6889,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-0"
 },
 "intl|aaa86a483888836242da663a46957894|1X2|Vitória Le Mans FC": {
 "src": "intl",
@@ -4916,8 +4916,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.1367,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-2"
 },
 "intl|219b1f7a6a968c14cb9777d7b994cdb9|1X2|Vitória Strasbourg": {
 "src": "intl",
@@ -4940,8 +4940,8 @@
 "first_seen": "2026-11-28T15:37+00:00",
 "last_fair": 0.4524,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-2"
 },
 "pt|id1000023872531052|1X2|Vitória Sporting CP": {
 "src": "pt",
@@ -4964,8 +4964,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.8667,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "3-2"
 },
 "intl|5f5235df01a384e23ff224101ff175e1|1X2|Vitória Brentford": {
 "src": "intl",
@@ -5012,8 +5012,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.7088,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-2"
 },
 "intl|0914c4bf6d6a0d17ddd946b34b4e8912|1X2|Vitória Manchester City": {
 "src": "intl",
@@ -5036,8 +5036,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.4609,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|b8725d38e30dcd0b3f19e689a65387d9|1X2|Vitória Fulham": {
 "src": "intl",
@@ -5060,8 +5060,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.3135,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-2"
 },
 "intl|e6ead961d2200d2a81bb31c2e3e4b09b|1X2|Vitória Newcastle United": {
 "src": "intl",
@@ -5084,8 +5084,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.5354,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-1"
 },
 "intl|b648a7246af1d3a839b0fcd212849a7c|1X2|Empate": {
 "src": "intl",
@@ -5132,8 +5132,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.2926,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-1"
 },
 "intl|dce7c3c907eb304c1884dc9f87ecda2f|1X2|Vitória Sevilla": {
 "src": "intl",
@@ -5156,8 +5156,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.6804,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "6-1"
 },
 "intl|4535d59d6670cc8342d5e6b40ce76fb4|1X2|Vitória SC Paderborn": {
 "src": "intl",
@@ -5180,8 +5180,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.0488,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-0"
 },
 "intl|5089643216359c9456d425930e6c57d9|1X2|Vitória Augsburg": {
 "src": "intl",
@@ -5204,8 +5204,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.4819,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "2-0"
 },
 "intl|cd71180a378c01105112f52d2764b922|1X2|Vitória FSV Mainz 05": {
 "src": "intl",
@@ -5228,8 +5228,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.1711,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "1-3"
 },
 "intl|2d1c66b6eb335336d2dd0739e090ed37|1X2|Vitória SC Freiburg": {
 "src": "intl",
@@ -5252,8 +5252,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.5214,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|cd4d6b19f7f06ffc538fbbb6984fb4c4|1X2|Vitória Borussia Dortmund": {
 "src": "intl",
@@ -5276,8 +5276,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.5989,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-1"
 },
 "intl|a1b1684ab8d51cc6692d6337106459ce|1X2|Vitória Elversberg": {
 "src": "intl",
@@ -5300,8 +5300,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.2684,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "5-2"
 },
 "intl|7a3763ed676aa657abff78f841bb851c|1X2|Vitória AS Roma": {
 "src": "intl",
@@ -5324,8 +5324,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.5699,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-0"
 },
 "intl|11e1b8546651036ec5c70eb8e91bb622|1X2|Vitória Frosinone": {
 "src": "intl",
@@ -5348,8 +5348,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.1716,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-4"
 },
 "intl|7c5bfc26c8bcf7406d9ef8aa7dda19f1|1X2|Vitória Udinese": {
 "src": "intl",
@@ -5372,8 +5372,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.1238,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-0"
 },
 "intl|c392b1fa1b32963c5daf3a415a0dfc2a|1X2|Vitória AC Milan": {
 "src": "intl",
@@ -5396,8 +5396,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.8091,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "1-0"
 },
 "intl|162927041eba2297840966c6f7955053|1X2|Vitória RC Lens": {
 "src": "intl",
@@ -5420,8 +5420,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.7425,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-1"
 },
 "intl|ebe354c9e9e99226e30939d97baeca99|1X2|Vitória Le Mans FC": {
 "src": "intl",
@@ -5444,8 +5444,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.1346,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-0"
 },
 "intl|3160c4ebce077755037d4ff63025fca5|1X2|Vitória Brest": {
 "src": "intl",
@@ -5468,8 +5468,8 @@
 "first_seen": "2026-11-30T19:24+00:00",
 "last_fair": 0.2751,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-3"
 },
 "pt|id1003448074173356|1X2|Vitória Kuopion Palloseura": {
 "src": "pt",
@@ -5492,8 +5492,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2259,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-1"
 },
 "intl|04d179c8e39e54b01cb2a4477a92b5f5|1X2|Vitória Liverpool": {
 "src": "intl",
@@ -5516,8 +5516,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.4727,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-0"
 },
 "intl|dfaf905afe62b3d0dbfe1757da362f21|1X2|Empate": {
 "src": "intl",
@@ -5540,8 +5540,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2922,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-0"
 },
 "intl|cd691e8b28d5b604d02299341205b52c|1X2|Vitória Arsenal": {
 "src": "intl",
@@ -5564,8 +5564,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.4892,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|59e9722830fbf906910c1526eddf110c|1X2|Vitória Real Madrid": {
 "src": "intl",
@@ -5588,8 +5588,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.6434,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|93deed2cc6f80d75270abbb13437c51c|1X2|Empate": {
 "src": "intl",
@@ -5612,8 +5612,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.3324,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-3"
 },
 "intl|4535d59d6670cc8342d5e6b40ce76fb4|1X2|Vitória Bayern Munich": {
 "src": "intl",
@@ -5636,8 +5636,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.861,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "1-0"
 },
 "intl|08bc048e18105e5b3e41fae5d67a0500|1X2|Empate": {
 "src": "intl",
@@ -5660,8 +5660,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2852,
 "last_seen": "2026-12-04T06:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-2"
 },
 "intl|dd58d91fd38ea068041fc37be366c5eb|1X2|Vitória Hamburger SV": {
 "src": "intl",
@@ -5682,8 +5682,8 @@
 "ev": 0.0252,
 "grupo": "desatualizada",
 "first_seen": "2026-12-04T06:43+00:00",
-"last_fair": 0.4134,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.4209,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -5708,8 +5708,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.7096,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|f518a80f5839eb0ed1dbb7a3a786b5ce|1X2|Vitória Troyes": {
 "src": "intl",
@@ -5732,8 +5732,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2513,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-2"
 },
 "intl|2c07c0c3ca22cd045e140f4054b91323|1X2|Vitória Nice": {
 "src": "intl",
@@ -5756,8 +5756,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2734,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-0"
 },
 "intl|68818e5f8db8ba9590e7afd67bf92cf5|1X2|Empate": {
 "src": "intl",
@@ -5780,8 +5780,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2887,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-1"
 },
 "intl|0e4ac9baa85b97d437b08b2f6a66e633|1X2|Vitória Sabah FK": {
 "src": "intl",
@@ -5804,8 +5804,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.0629,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-2"
 },
 "intl|c37eddcccf96c6e365db48d92361243e|1X2|Vitória Aston Villa": {
 "src": "intl",
@@ -5828,8 +5828,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2697,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|2f13c5da1a2d2a94e4ceb59feca66992|1X2|Vitória Manchester City": {
 "src": "intl",
@@ -5852,8 +5852,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2907,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-1"
 },
 "intl|87632464088d5ba058a6778feb2dc1a7|1X2|Vitória Slavia Praha": {
 "src": "intl",
@@ -5876,8 +5876,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.0471,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "3-5"
 },
 "intl|02ef18ded1d7ed2c53c83802f1b260a4|1X2|Vitória Shakhtar Donetsk": {
 "src": "intl",
@@ -5900,8 +5900,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.5987,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-3"
 },
 "intl|90941f0ac4b961cf3e119d5dce65ccfa|1X2|Vitória Real Madrid": {
 "src": "intl",
@@ -5924,8 +5924,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.314,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "2-4"
 },
 "intl|30e99708798a975dc6d3c7ae8f72062f|1X2|Vitória PSV Eindhoven": {
 "src": "intl",
@@ -5948,8 +5948,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.2904,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|a0b196dc9126e2ff5b24e07f0b7cbad1|1X2|Vitória RC Lens": {
 "src": "intl",
@@ -5972,8 +5972,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.4165,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "4-0"
 },
 "intl|62756acb4634f1b47e135cca1ca7f96e|1X2|Vitória TSG Hoffenheim": {
 "src": "intl",
@@ -5996,8 +5996,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.3813,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "1-4"
 },
 "intl|7a3ee787c3b9e721e3198a75f1c73f6c|1X2|Vitória Jagiellonia Białystok": {
 "src": "intl",
@@ -6020,8 +6020,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.216,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-2"
 },
 "intl|8db8757f07e81f9737b3023f4f23a6c7|1X2|Vitória Rennes": {
 "src": "intl",
@@ -6044,8 +6044,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.5614,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "2-1"
 },
 "intl|edbdd61fe8779811320eb3fccbaa7c04|1X2|Vitória FC Ararat-Armenia": {
 "src": "intl",
@@ -6068,8 +6068,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.1424,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-3"
 },
 "intl|d53edd76832cb10e01dc73412241d3f4|1X2|Vitória Olympiakos Piraeus": {
 "src": "intl",
@@ -6092,8 +6092,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.6251,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "intl|53e8fe5cddc0274fa5b093aa1c31b239|1X2|Vitória AC Milan": {
 "src": "intl",
@@ -6236,8 +6236,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.1183,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-4"
 },
 "intl|161d35ff6d6df7a6b38137769b10291a|1X2|Vitória FK Jablonec": {
 "src": "intl",
@@ -6260,8 +6260,8 @@
 "first_seen": "2026-12-04T06:43+00:00",
 "last_fair": 0.1539,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-0"
 },
 "intl|a2614561a38a29c8859dcae8f942833f|1X2|Vitória Ajax": {
 "src": "intl",
@@ -6308,8 +6308,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.4747,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "4-2"
 },
 "intl|e6ead961d2200d2a81bb31c2e3e4b09b|1X2|Empate": {
 "src": "intl",
@@ -6332,8 +6332,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.2608,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-1"
 },
 "intl|719efb642d4e7a8c77f8eb9bd37e0039|1X2|Empate": {
 "src": "intl",
@@ -6354,8 +6354,8 @@
 "ev": 0.0298,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.2631,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2623,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6378,8 +6378,8 @@
 "ev": 0.0794,
 "grupo": "valor",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.2226,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2229,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6404,8 +6404,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.3115,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-3"
 },
 "intl|24d5861f7f820bd4e070deaaa063fac9|1X2|Vitória Atlético Madrid": {
 "src": "intl",
@@ -6428,8 +6428,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.615,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "5-6"
 },
 "intl|1f5686124b17d6802d5f8ed5cbbfa1b1|1X2|Vitória Levante": {
 "src": "intl",
@@ -6450,8 +6450,8 @@
 "ev": 0.0311,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.3671,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.3564,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6474,8 +6474,8 @@
 "ev": 0.0519,
 "grupo": "valor",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.0668,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.0425,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6498,8 +6498,8 @@
 "ev": 0.0319,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.1658,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1719,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6522,8 +6522,8 @@
 "ev": 0.0226,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.1267,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1328,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6548,8 +6548,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.1083,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-1"
 },
 "intl|388c70bbc3bc49af4a2245b4caebd730|1X2|Empate": {
 "src": "intl",
@@ -6572,8 +6572,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.3058,
 "last_seen": "2026-12-05T15:43+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "2-2"
 },
 "intl|e14f8c52d44db0f33abb0c108145fb09|1X2|Vitória Cagliari": {
 "src": "intl",
@@ -6596,8 +6596,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.1826,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-1"
 },
 "intl|04006bf5491b1c28063fcc8f2dfeda90|1X2|Vitória Toulouse": {
 "src": "intl",
@@ -6618,8 +6618,8 @@
 "ev": 0.0316,
 "grupo": "marginal",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.5218,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.5156,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6642,8 +6642,8 @@
 "ev": 0.0309,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.6794,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.6841,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6666,8 +6666,8 @@
 "ev": 0.025,
 "grupo": "desatualizada",
 "first_seen": "2026-12-05T15:43+00:00",
-"last_fair": 0.5326,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.5072,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6692,8 +6692,8 @@
 "first_seen": "2026-12-05T15:43+00:00",
 "last_fair": 0.2777,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "1-1"
 },
 "pt|id1003448074173374|1X2|Vitória Heart of Midlothian FC": {
 "src": "pt",
@@ -6738,8 +6738,8 @@
 "ev": 0.0233,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.1734,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1877,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6762,8 +6762,8 @@
 "ev": 0.0241,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.1969,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1923,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6786,8 +6786,8 @@
 "ev": 0.0284,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.097,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.0971,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6810,8 +6810,8 @@
 "ev": 0.0335,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.4361,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.4506,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6834,8 +6834,8 @@
 "ev": 0.047,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.0524,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.0485,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6858,8 +6858,8 @@
 "ev": 0.0229,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.8596,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.8674,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6882,8 +6882,8 @@
 "ev": 0.0851,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.2647,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2592,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6906,8 +6906,8 @@
 "ev": 0.027,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.3356,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.3379,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6930,8 +6930,8 @@
 "ev": 0.0265,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.3979,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.4102,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6954,8 +6954,8 @@
 "ev": 0.0411,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.1795,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2258,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -6980,8 +6980,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.2555,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "3-1"
 },
 "intl|56d607f7a2c1f59158ac8ebddcad0d49|1X2|Vitória Lecce": {
 "src": "intl",
@@ -7002,8 +7002,8 @@
 "ev": 0.0228,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.3788,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.3671,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7026,8 +7026,8 @@
 "ev": 0.0238,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.2327,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2332,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7050,8 +7050,8 @@
 "ev": 0.0336,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.4635,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.4774,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7074,8 +7074,8 @@
 "ev": 0.023,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.1967,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1628,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7098,8 +7098,8 @@
 "ev": 0.0266,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.419,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.4259,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7122,8 +7122,8 @@
 "ev": 0.1376,
 "grupo": "desatualizada",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.1338,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.1199,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7146,8 +7146,8 @@
 "ev": 0.0289,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.2781,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2786,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7170,8 +7170,8 @@
 "ev": 0.0386,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.3147,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.3203,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7194,8 +7194,8 @@
 "ev": 0.029,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.3548,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.337,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7218,8 +7218,8 @@
 "ev": 0.0298,
 "grupo": "marginal",
 "first_seen": "2026-12-07T19:46+00:00",
-"last_fair": 0.2019,
-"last_seen": "2026-12-07T19:46+00:00",
+"last_fair": 0.2026,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 },
@@ -7244,8 +7244,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.242,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-1"
 },
 "intl|90941f0ac4b961cf3e119d5dce65ccfa|1X2|Vitória Arsenal": {
 "src": "intl",
@@ -7268,8 +7268,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.4568,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-4"
 },
 "intl|a0b196dc9126e2ff5b24e07f0b7cbad1|1X2|Vitória Bodø/Glimt": {
 "src": "intl",
@@ -7292,8 +7292,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.3462,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "4-0"
 },
 "intl|b6223a8630a2bb549b8b0b92db3a673d|1X2|Vitória Omonoia FC": {
 "src": "intl",
@@ -7316,8 +7316,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.315,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "2-3"
 },
 "intl|e0e928315b7daa85f25d40219a120598|1X2|Vitória Real Sociedad": {
 "src": "intl",
@@ -7364,8 +7364,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.4012,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 1,
+"score": "0-3"
 },
 "intl|3c293caf5f59afaaa0c7c75137297798|1X2|Empate": {
 "src": "intl",
@@ -7388,8 +7388,8 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.3004,
 "last_seen": "2026-12-07T19:46+00:00",
-"result": null,
-"score": null
+"result": 0,
+"score": "0-3"
 },
 "intl|53c0f3973337086defe6726f48f1cd98|1X2|Vitória FC Twente Enschede": {
 "src": "intl",
@@ -7436,6 +7436,366 @@
 "first_seen": "2026-12-07T19:46+00:00",
 "last_fair": 0.4995,
 "last_seen": "2026-12-07T19:46+00:00",
+"result": null,
+"score": null
+},
+"intl|34d1c7380c6c304f12e434c3c87e430f|1X2|Vitória Nottingham Forest": {
+"src": "intl",
+"comp": "Premier League",
+"date": "2026-12-13",
+"kickoff": "2026-12-13T14:00:00Z",
+"jogo": "Sunderland – Nottingham Forest",
+"home": "Sunderland",
+"away": "Nottingham Forest",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "2",
+"aposta": "Vitória Nottingham Forest",
+"casa": "BetAnything",
+"odd": 2.45,
+"fair": 0.4464,
+"ev": 0.0936,
+"grupo": "valor",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.4464,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|df7807df6be2c01cc46b590122c1cd7c|1X2|Empate": {
+"src": "intl",
+"comp": "Premier League",
+"date": "2026-12-13",
+"kickoff": "2026-12-13T16:30:00Z",
+"jogo": "Coventry City – Aston Villa",
+"home": "Coventry City",
+"away": "Aston Villa",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "X",
+"aposta": "Empate",
+"casa": "Unibet",
+"odd": 3.85,
+"fair": 0.2858,
+"ev": 0.1003,
+"grupo": "valor",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.2858,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|a0779dbc294bff027431b9ab20c1ef45|1X2|Vitória Barcelona": {
+"src": "intl",
+"comp": "La Liga",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T17:30:00Z",
+"jogo": "Málaga – Barcelona",
+"home": "Málaga",
+"away": "Barcelona",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "2",
+"aposta": "Vitória Barcelona",
+"casa": "1xBet",
+"odd": 1.15,
+"fair": 0.8923,
+"ev": 0.0261,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.8923,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|52a005e23716872fc40b6471bdfcc80f|1X2|Vitória Real Racing Club de Santander": {
+"src": "intl",
+"comp": "La Liga",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T20:00:00Z",
+"jogo": "Real Betis – Real Racing Club de Santander",
+"home": "Real Betis",
+"away": "Real Racing Club de Santander",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "2",
+"aposta": "Vitória Real Racing Club de Santander",
+"casa": "1xBet",
+"odd": 7.4,
+"fair": 0.1428,
+"ev": 0.0566,
+"grupo": "valor",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.1428,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|1d1a2c119065ac2e071edcbb245bed65|1X2|Vitória Espanyol": {
+"src": "intl",
+"comp": "La Liga",
+"date": "2026-12-14",
+"kickoff": "2026-12-14T20:00:00Z",
+"jogo": "Espanyol – Celta Vigo",
+"home": "Espanyol",
+"away": "Celta Vigo",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Espanyol",
+"casa": "1xBet",
+"odd": 2.74,
+"fair": 0.3731,
+"ev": 0.0223,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.3731,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|1d1a2c119065ac2e071edcbb245bed65|1X2|Empate": {
+"src": "intl",
+"comp": "La Liga",
+"date": "2026-12-14",
+"kickoff": "2026-12-14T20:00:00Z",
+"jogo": "Espanyol – Celta Vigo",
+"home": "Espanyol",
+"away": "Celta Vigo",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "X",
+"aposta": "Empate",
+"casa": "1xBet",
+"odd": 3.38,
+"fair": 0.3036,
+"ev": 0.0261,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.3036,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|0ee7d2de961840b4b4d87dbb1ba3655f|1X2|Vitória Eintracht Frankfurt": {
+"src": "intl",
+"comp": "Bundesliga",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T17:30:00Z",
+"jogo": "Borussia Monchengladbach – Eintracht Frankfurt",
+"home": "Borussia Monchengladbach",
+"away": "Eintracht Frankfurt",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "2",
+"aposta": "Vitória Eintracht Frankfurt",
+"casa": "1xBet",
+"odd": 2.36,
+"fair": 0.4378,
+"ev": 0.0331,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.4378,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|f6f4ca507cfce97686f1805091e6e4d2|1X2|Vitória Fiorentina": {
+"src": "intl",
+"comp": "Serie A",
+"date": "2026-12-13",
+"kickoff": "2026-12-13T17:00:00Z",
+"jogo": "Parma – Fiorentina",
+"home": "Parma",
+"away": "Fiorentina",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "2",
+"aposta": "Vitória Fiorentina",
+"casa": "1xBet",
+"odd": 1.65,
+"fair": 0.6183,
+"ev": 0.0202,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.6183,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|69e8360e54f526b39c6a48eb5082592d|1X2|Vitória Juventus": {
+"src": "intl",
+"comp": "Serie A",
+"date": "2026-12-14",
+"kickoff": "2026-12-14T19:45:00Z",
+"jogo": "Juventus – Monza",
+"home": "Juventus",
+"away": "Monza",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Juventus",
+"casa": "1xBet",
+"odd": 1.48,
+"fair": 0.6988,
+"ev": 0.0342,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.6988,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|04006bf5491b1c28063fcc8f2dfeda90|1X2|Vitória Auxerre": {
+"src": "intl",
+"comp": "Ligue 1",
+"date": "2026-12-11",
+"kickoff": "2026-12-11T19:45:00Z",
+"jogo": "Auxerre – Toulouse",
+"home": "Auxerre",
+"away": "Toulouse",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Auxerre",
+"casa": "1xBet",
+"odd": 4.37,
+"fair": 0.2349,
+"ev": 0.0266,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.2349,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|937d5d2a271843f9e36240ad5adde19d|1X2|Vitória Angers": {
+"src": "intl",
+"comp": "Ligue 1",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T19:45:00Z",
+"jogo": "Angers – Strasbourg",
+"home": "Angers",
+"away": "Strasbourg",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Angers",
+"casa": "LeoVegas, Unibet",
+"odd": 4.3,
+"fair": 0.2421,
+"ev": 0.0412,
+"grupo": "marginal",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.2421,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|937d5d2a271843f9e36240ad5adde19d|1X2|Empate": {
+"src": "intl",
+"comp": "Ligue 1",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T19:45:00Z",
+"jogo": "Angers – Strasbourg",
+"home": "Angers",
+"away": "Strasbourg",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "X",
+"aposta": "Empate",
+"casa": "LeoVegas, Unibet",
+"odd": 4.1,
+"fair": 0.2507,
+"ev": 0.0277,
+"grupo": "marginal",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.2507,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|a8e014bd2e0d084e5f8aacd32f7e046f|1X2|Vitória Brest": {
+"src": "intl",
+"comp": "Ligue 1",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T19:45:00Z",
+"jogo": "Brest – Troyes",
+"home": "Brest",
+"away": "Troyes",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Brest",
+"casa": "1xBet, GTbets",
+"odd": 1.85,
+"fair": 0.5517,
+"ev": 0.0206,
+"grupo": "marginal",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.5517,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|1500f530acbfb0418a5b192d23c0fb31|1X2|Vitória Rennes": {
+"src": "intl",
+"comp": "Ligue 1",
+"date": "2026-12-13",
+"kickoff": "2026-12-13T16:15:00Z",
+"jogo": "Rennes – AS Monaco",
+"home": "Rennes",
+"away": "AS Monaco",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória Rennes",
+"casa": "1xBet",
+"odd": 2.53,
+"fair": 0.4082,
+"ev": 0.0328,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.4082,
+"last_seen": "2026-12-10T22:56+00:00",
+"result": null,
+"score": null
+},
+"intl|6cf42e174408365b3794529061e114f8|1X2|Vitória CS Maritimo": {
+"src": "intl",
+"comp": "Liga Portugal",
+"date": "2026-12-12",
+"kickoff": "2026-12-12T18:00:00Z",
+"jogo": "CS Maritimo – Rio Ave FC",
+"home": "CS Maritimo",
+"away": "Rio Ave FC",
+"cat": "1X2",
+"kind": "1x2",
+"line": 0,
+"side": "1",
+"aposta": "Vitória CS Maritimo",
+"casa": "GTbets",
+"odd": 2.17,
+"fair": 0.4716,
+"ev": 0.0234,
+"grupo": "desatualizada",
+"first_seen": "2026-12-10T22:56+00:00",
+"last_fair": 0.4716,
+"last_seen": "2026-12-10T22:56+00:00",
 "result": null,
 "score": null
 }
