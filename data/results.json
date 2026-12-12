@@ -1,50 +1,6 @@
 [
 {
 "comp": "Premier League",
-"date": "2026-10-11",
-"home": "Crystal Palace",
-"away": "Nott'm Forest",
-"hg": 3,
-"ag": 1,
-"hthg": 2,
-"htag": 1,
-"corners": 13
-},
-{
-"comp": "Premier League",
-"date": "2026-10-11",
-"home": "Hull",
-"away": "Everton",
-"hg": 2,
-"ag": 2,
-"hthg": 0,
-"htag": 0,
-"corners": 13
-},
-{
-"comp": "Premier League",
-"date": "2026-10-11",
-"home": "Liverpool",
-"away": "Man City",
-"hg": 0,
-"ag": 3,
-"hthg": 0,
-"htag": 0,
-"corners": 11
-},
-{
-"comp": "Premier League",
-"date": "2026-10-12",
-"home": "Coventry",
-"away": "Newcastle",
-"hg": 4,
-"ag": 1,
-"hthg": 1,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "Premier League",
 "date": "2026-10-17",
 "home": "Everton",
 "away": "Chelsea",
@@ -372,61 +328,6 @@
 "hthg": 0,
 "htag": 0,
 "corners": 9
-},
-{
-"comp": "La Liga",
-"date": "2026-10-11",
-"home": "Elche",
-"away": "Celta",
-"hg": 0,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 7
-},
-{
-"comp": "La Liga",
-"date": "2026-10-11",
-"home": "Sociedad",
-"away": "La Coruna",
-"hg": 3,
-"ag": 2,
-"hthg": 2,
-"htag": 0,
-"corners": 17
-},
-{
-"comp": "La Liga",
-"date": "2026-10-11",
-"home": "Betis",
-"away": "Osasuna",
-"hg": 5,
-"ag": 2,
-"hthg": 2,
-"htag": 0,
-"corners": 12
-},
-{
-"comp": "La Liga",
-"date": "2026-10-11",
-"home": "Santander",
-"away": "Valencia",
-"hg": 2,
-"ag": 2,
-"hthg": 1,
-"htag": 1,
-"corners": 11
-},
-{
-"comp": "La Liga",
-"date": "2026-10-12",
-"home": "Levante",
-"away": "Sevilla",
-"hg": 3,
-"ag": 3,
-"hthg": 0,
-"htag": 1,
-"corners": 7
 },
 {
 "comp": "La Liga",
@@ -771,28 +672,6 @@
 },
 {
 "comp": "Bundesliga",
-"date": "2026-10-11",
-"home": "FC Koln",
-"away": "M'gladbach",
-"hg": 2,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 12
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-11",
-"home": "Freiburg",
-"away": "Schalke 04",
-"hg": 2,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 9
-},
-{
-"comp": "Bundesliga",
 "date": "2026-10-16",
 "home": "Ein Frankfurt",
 "away": "FC Koln",
@@ -1087,83 +966,6 @@
 "hthg": 1,
 "htag": 1,
 "corners": 12
-},
-{
-"comp": "Serie A",
-"date": "2026-10-11",
-"home": "Como",
-"away": "Roma",
-"hg": 0,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "Serie A",
-"date": "2026-10-11",
-"home": "Lazio",
-"away": "Monza",
-"hg": 3,
-"ag": 1,
-"hthg": 2,
-"htag": 0,
-"corners": 13
-},
-{
-"comp": "Serie A",
-"date": "2026-10-11",
-"home": "Lecce",
-"away": "Bologna",
-"hg": 1,
-"ag": 2,
-"hthg": 0,
-"htag": 1,
-"corners": 13
-},
-{
-"comp": "Serie A",
-"date": "2026-10-11",
-"home": "Sassuolo",
-"away": "Milan",
-"hg": 1,
-"ag": 1,
-"hthg": 0,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "Serie A",
-"date": "2026-10-11",
-"home": "Cagliari",
-"away": "Juventus",
-"hg": 1,
-"ag": 1,
-"hthg": 1,
-"htag": 0,
-"corners": 10
-},
-{
-"comp": "Serie A",
-"date": "2026-10-12",
-"home": "Atalanta",
-"away": "Venezia",
-"hg": 3,
-"ag": 1,
-"hthg": 3,
-"htag": 1,
-"corners": 15
-},
-{
-"comp": "Serie A",
-"date": "2026-10-12",
-"home": "Torino",
-"away": "Udinese",
-"hg": 2,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 7
 },
 {
 "comp": "Serie A",
@@ -1607,39 +1409,6 @@
 },
 {
 "comp": "Ligue 1",
-"date": "2026-10-11",
-"home": "Nice",
-"away": "Strasbourg",
-"hg": 2,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 5
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-11",
-"home": "Rennes",
-"away": "Auxerre",
-"hg": 4,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 17
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-11",
-"home": "Troyes",
-"away": "Marseille",
-"hg": 0,
-"ag": 2,
-"hthg": 0,
-"htag": 0,
-"corners": 9
-},
-{
-"comp": "Ligue 1",
 "date": "2026-10-16",
 "home": "Le Mans",
 "away": "Toulouse",
@@ -1934,50 +1703,6 @@
 "hthg": 0,
 "htag": 0,
 "corners": 10
-},
-{
-"comp": "Liga Portugal",
-"date": "2026-10-11",
-"home": "Rio Ave",
-"away": "Nacional",
-"hg": 3,
-"ag": 2,
-"hthg": 1,
-"htag": 1,
-"corners": 16
-},
-{
-"comp": "Liga Portugal",
-"date": "2026-10-11",
-"home": "Benfica",
-"away": "Guimaraes",
-"hg": 2,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 17
-},
-{
-"comp": "Liga Portugal",
-"date": "2026-10-11",
-"home": "Arouca",
-"away": "Estrela",
-"hg": 1,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 11
-},
-{
-"comp": "Liga Portugal",
-"date": "2026-10-12",
-"home": "Famalicao",
-"away": "Alverca",
-"hg": 1,
-"ag": 4,
-"hthg": 1,
-"htag": 1,
-"corners": 11
 },
 {
 "comp": "Liga Portugal",
