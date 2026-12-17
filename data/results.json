@@ -1,61 +1,6 @@
 [
 {
 "comp": "Premier League",
-"date": "2026-10-17",
-"home": "Everton",
-"away": "Chelsea",
-"hg": 0,
-"ag": 2,
-"hthg": 0,
-"htag": 0,
-"corners": 12
-},
-{
-"comp": "Premier League",
-"date": "2026-10-17",
-"home": "Brentford",
-"away": "Liverpool",
-"hg": 1,
-"ag": 2,
-"hthg": 1,
-"htag": 0,
-"corners": 12
-},
-{
-"comp": "Premier League",
-"date": "2026-10-17",
-"home": "Fulham",
-"away": "Hull",
-"hg": 1,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 12
-},
-{
-"comp": "Premier League",
-"date": "2026-10-17",
-"home": "Man City",
-"away": "Ipswich",
-"hg": 3,
-"ag": 2,
-"hthg": 2,
-"htag": 1,
-"corners": 5
-},
-{
-"comp": "Premier League",
-"date": "2026-10-17",
-"home": "Newcastle",
-"away": "Aston Villa",
-"hg": 0,
-"ag": 1,
-"hthg": 0,
-"htag": 1,
-"corners": 9
-},
-{
-"comp": "Premier League",
 "date": "2026-10-18",
 "home": "Bournemouth",
 "away": "Sunderland",
@@ -328,61 +273,6 @@
 "hthg": 0,
 "htag": 0,
 "corners": 9
-},
-{
-"comp": "La Liga",
-"date": "2026-10-16",
-"home": "La Coruna",
-"away": "Levante",
-"hg": 1,
-"ag": 1,
-"hthg": 0,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "La Liga",
-"date": "2026-10-17",
-"home": "Espanol",
-"away": "Ath Madrid",
-"hg": 0,
-"ag": 1,
-"hthg": 0,
-"htag": 0,
-"corners": 16
-},
-{
-"comp": "La Liga",
-"date": "2026-10-17",
-"home": "Villarreal",
-"away": "Elche",
-"hg": 0,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 15
-},
-{
-"comp": "La Liga",
-"date": "2026-10-17",
-"home": "Betis",
-"away": "Barcelona",
-"hg": 2,
-"ag": 5,
-"hthg": 1,
-"htag": 2,
-"corners": 7
-},
-{
-"comp": "La Liga",
-"date": "2026-10-17",
-"home": "Valencia",
-"away": "Ath Bilbao",
-"hg": 0,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 8
 },
 {
 "comp": "La Liga",
@@ -672,83 +562,6 @@
 },
 {
 "comp": "Bundesliga",
-"date": "2026-10-16",
-"home": "Ein Frankfurt",
-"away": "FC Koln",
-"hg": 1,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 10
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Elversberg",
-"away": "Augsburg",
-"hg": 4,
-"ag": 3,
-"hthg": 3,
-"htag": 1,
-"corners": 16
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Hamburg",
-"away": "Stuttgart",
-"hg": 1,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 14
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Schalke 04",
-"away": "Mainz",
-"hg": 0,
-"ag": 1,
-"hthg": 0,
-"htag": 1,
-"corners": 5
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Union Berlin",
-"away": "Dortmund",
-"hg": 0,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 10
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Werder Bremen",
-"away": "Paderborn",
-"hg": 2,
-"ag": 2,
-"hthg": 0,
-"htag": 2,
-"corners": 8
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-17",
-"home": "Bayern Munich",
-"away": "RB Leipzig",
-"hg": 6,
-"ag": 1,
-"hthg": 3,
-"htag": 0,
-"corners": 14
-},
-{
-"comp": "Bundesliga",
 "date": "2026-10-18",
 "home": "Leverkusen",
 "away": "Freiburg",
@@ -966,50 +779,6 @@
 "hthg": 1,
 "htag": 1,
 "corners": 12
-},
-{
-"comp": "Serie A",
-"date": "2026-10-16",
-"home": "Frosinone",
-"away": "Sassuolo",
-"hg": 4,
-"ag": 2,
-"hthg": 3,
-"htag": 2,
-"corners": 9
-},
-{
-"comp": "Serie A",
-"date": "2026-10-17",
-"home": "Venezia",
-"away": "Napoli",
-"hg": 1,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 12
-},
-{
-"comp": "Serie A",
-"date": "2026-10-17",
-"home": "Bologna",
-"away": "Inter",
-"hg": 1,
-"ag": 3,
-"hthg": 1,
-"htag": 1,
-"corners": 8
-},
-{
-"comp": "Serie A",
-"date": "2026-10-17",
-"home": "Roma",
-"away": "Genoa",
-"hg": 2,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 8
 },
 {
 "comp": "Serie A",
@@ -1406,50 +1175,6 @@
 "hthg": 0,
 "htag": 1,
 "corners": 12
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-16",
-"home": "Le Mans",
-"away": "Toulouse",
-"hg": 0,
-"ag": 3,
-"hthg": 0,
-"htag": 0,
-"corners": 4
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-17",
-"home": "Strasbourg",
-"away": "Paris SG",
-"hg": 1,
-"ag": 3,
-"hthg": 1,
-"htag": 0,
-"corners": 9
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-17",
-"home": "Lille",
-"away": "Brest",
-"hg": 1,
-"ag": 1,
-"hthg": 0,
-"htag": 1,
-"corners": 7
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-17",
-"home": "Troyes",
-"away": "Lens",
-"hg": 1,
-"ag": 3,
-"hthg": 1,
-"htag": 2,
-"corners": 10
 },
 {
 "comp": "Ligue 1",
