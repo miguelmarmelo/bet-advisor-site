@@ -1,61 +1,6 @@
 [
 {
 "comp": "Premier League",
-"date": "2026-10-18",
-"home": "Bournemouth",
-"away": "Sunderland",
-"hg": 2,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "Premier League",
-"date": "2026-10-18",
-"home": "Brighton",
-"away": "Crystal Palace",
-"hg": 5,
-"ag": 0,
-"hthg": 3,
-"htag": 0,
-"corners": 13
-},
-{
-"comp": "Premier League",
-"date": "2026-10-18",
-"home": "Leeds",
-"away": "Man United",
-"hg": 1,
-"ag": 1,
-"hthg": 0,
-"htag": 1,
-"corners": 5
-},
-{
-"comp": "Premier League",
-"date": "2026-10-18",
-"home": "Nott'm Forest",
-"away": "Arsenal",
-"hg": 0,
-"ag": 1,
-"hthg": 0,
-"htag": 0,
-"corners": 14
-},
-{
-"comp": "Premier League",
-"date": "2026-10-19",
-"home": "Tottenham",
-"away": "Coventry",
-"hg": 3,
-"ag": 1,
-"hthg": 1,
-"htag": 0,
-"corners": 8
-},
-{
-"comp": "Premier League",
 "date": "2026-10-23",
 "home": "Ipswich",
 "away": "Nott'm Forest",
@@ -273,61 +218,6 @@
 "hthg": 0,
 "htag": 0,
 "corners": 9
-},
-{
-"comp": "La Liga",
-"date": "2026-10-18",
-"home": "Osasuna",
-"away": "Santander",
-"hg": 2,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 11
-},
-{
-"comp": "La Liga",
-"date": "2026-10-18",
-"home": "Celta",
-"away": "Alaves",
-"hg": 2,
-"ag": 1,
-"hthg": 0,
-"htag": 0,
-"corners": 4
-},
-{
-"comp": "La Liga",
-"date": "2026-10-18",
-"home": "Malaga",
-"away": "Sociedad",
-"hg": 2,
-"ag": 5,
-"hthg": 0,
-"htag": 2,
-"corners": 9
-},
-{
-"comp": "La Liga",
-"date": "2026-10-18",
-"home": "Real Madrid",
-"away": "Sevilla",
-"hg": 4,
-"ag": 1,
-"hthg": 2,
-"htag": 0,
-"corners": 3
-},
-{
-"comp": "La Liga",
-"date": "2026-10-19",
-"home": "Getafe",
-"away": "Vallecano",
-"hg": 1,
-"ag": 1,
-"hthg": 0,
-"htag": 1,
-"corners": 16
 },
 {
 "comp": "La Liga",
@@ -562,28 +452,6 @@
 },
 {
 "comp": "Bundesliga",
-"date": "2026-10-18",
-"home": "Leverkusen",
-"away": "Freiburg",
-"hg": 2,
-"ag": 1,
-"hthg": 1,
-"htag": 1,
-"corners": 7
-},
-{
-"comp": "Bundesliga",
-"date": "2026-10-18",
-"home": "M'gladbach",
-"away": "Hoffenheim",
-"hg": 1,
-"ag": 2,
-"hthg": 0,
-"htag": 1,
-"corners": 9
-},
-{
-"comp": "Bundesliga",
 "date": "2026-10-23",
 "home": "Stuttgart",
 "away": "M'gladbach",
@@ -779,72 +647,6 @@
 "hthg": 1,
 "htag": 1,
 "corners": 12
-},
-{
-"comp": "Serie A",
-"date": "2026-10-18",
-"home": "Udinese",
-"away": "Lecce",
-"hg": 0,
-"ag": 3,
-"hthg": 0,
-"htag": 2,
-"corners": 5
-},
-{
-"comp": "Serie A",
-"date": "2026-10-18",
-"home": "Fiorentina",
-"away": "Como",
-"hg": 1,
-"ag": 3,
-"hthg": 1,
-"htag": 2,
-"corners": 16
-},
-{
-"comp": "Serie A",
-"date": "2026-10-18",
-"home": "Milan",
-"away": "Atalanta",
-"hg": 3,
-"ag": 2,
-"hthg": 2,
-"htag": 0,
-"corners": 4
-},
-{
-"comp": "Serie A",
-"date": "2026-10-18",
-"home": "Juventus",
-"away": "Lazio",
-"hg": 0,
-"ag": 3,
-"hthg": 0,
-"htag": 1,
-"corners": 12
-},
-{
-"comp": "Serie A",
-"date": "2026-10-19",
-"home": "Monza",
-"away": "Cagliari",
-"hg": 4,
-"ag": 0,
-"hthg": 1,
-"htag": 0,
-"corners": 9
-},
-{
-"comp": "Serie A",
-"date": "2026-10-19",
-"home": "Parma",
-"away": "Torino",
-"hg": 0,
-"ag": 3,
-"hthg": 0,
-"htag": 2,
-"corners": 8
 },
 {
 "comp": "Serie A",
@@ -1178,61 +980,6 @@
 },
 {
 "comp": "Ligue 1",
-"date": "2026-10-18",
-"home": "Angers",
-"away": "Marseille",
-"hg": 2,
-"ag": 5,
-"hthg": 1,
-"htag": 2,
-"corners": 7
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-18",
-"home": "Le Havre",
-"away": "Auxerre",
-"hg": 1,
-"ag": 3,
-"hthg": 0,
-"htag": 1,
-"corners": 11
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-18",
-"home": "Lorient",
-"away": "Monaco",
-"hg": 1,
-"ag": 0,
-"hthg": 0,
-"htag": 0,
-"corners": 7
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-18",
-"home": "Paris FC",
-"away": "Rennes",
-"hg": 4,
-"ag": 3,
-"hthg": 2,
-"htag": 1,
-"corners": 7
-},
-{
-"comp": "Ligue 1",
-"date": "2026-10-18",
-"home": "Lyon",
-"away": "Nice",
-"hg": 2,
-"ag": 1,
-"hthg": 2,
-"htag": 1,
-"corners": 10
-},
-{
-"comp": "Ligue 1",
 "date": "2026-10-23",
 "home": "Brest",
 "away": "Nice",
@@ -1428,17 +1175,6 @@
 "hthg": 0,
 "htag": 0,
 "corners": 10
-},
-{
-"comp": "Liga Portugal",
-"date": "2026-10-19",
-"home": "Sp Braga",
-"away": "Gil Vicente",
-"hg": 1,
-"ag": 2,
-"hthg": 1,
-"htag": 0,
-"corners": 5
 },
 {
 "comp": "Liga Portugal",
@@ -6576,5 +6312,203 @@
 "hthg": 1,
 "htag": 0,
 "corners": 12
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Inter Club d'Escaldes",
+"away": "AGF Aarhus",
+"hg": 0,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "AS Monaco",
+"away": "Lincoln Red Imps FC",
+"hg": 6,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Ajax",
+"away": "Getafe",
+"hg": 1,
+"ag": 2,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Atalanta BC",
+"away": "Mjällby AIF",
+"hg": 4,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Panathinaikos FC",
+"away": "Brighton and Hove Albion",
+"hg": 1,
+"ag": 1,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Universitatea Craiova",
+"away": "FC Copenhagen",
+"hg": 0,
+"ag": 3,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FK Jablonec",
+"away": "FC Iberia 1999",
+"hg": 1,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FC Twente Enschede",
+"away": "FC Kairat",
+"hg": 1,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FC Lugano",
+"away": "Sint Truiden",
+"hg": 2,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FC Midtjylland",
+"away": "Hajduk Split",
+"hg": 0,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FC Nordsjaelland",
+"away": "KuPS Kuopio",
+"hg": 5,
+"ag": 1,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "PFC CSKA Sofia",
+"away": "FC Thun",
+"hg": 4,
+"ag": 1,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FK Borac Banja Luka",
+"away": "Riga FC",
+"hg": 0,
+"ag": 6,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "FK Kauno Žalgiris",
+"away": "SC Freiburg",
+"hg": 0,
+"ag": 3,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Gent",
+"away": "SK Brann",
+"hg": 2,
+"ag": 0,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Pafos FC",
+"away": "Hearts",
+"hg": 0,
+"ag": 2,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "SC Braga",
+"away": "KF Egnatia",
+"hg": 4,
+"ag": 2,
+"hthg": null,
+"htag": null,
+"corners": null
+},
+{
+"comp": "Conference",
+"date": "2026-12-17",
+"home": "Red Star Belgrade",
+"away": "Trabzonspor",
+"hg": 2,
+"ag": 1,
+"hthg": null,
+"htag": null,
+"corners": null
 }
 ]
